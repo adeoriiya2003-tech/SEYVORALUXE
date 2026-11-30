@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171814" />
+    <meta
+      name="description"
+      content="Tell SEYVORALUXE what you have in mind. Send an order inquiry directly to the tailor on WhatsApp."
+    />
+    <title>Custom Orders | SEYVORALUXE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="SEYVORALUXE home"
+        ><span>SEYVORA<span class="brand-accent">LUXE</span></span
+        ><small>AFRICAN MENSWEAR</small></a
+      ><button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="collections.html">Collections</a
+        ><a href="about.html">Our story</a
+        ><a class="nav-order active" href="order.html"
+          >Custom orders <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-masthead order-masthead">
+        <div class="page-width masthead-inner">
+          <p class="eyebrow light-eyebrow">
+            <span></span> YOUR ORDER STARTS HERE
+          </p>
+          <h1>Tell us what<br /><em>you have in mind.</em></h1>
+          <p>
+            Share a few details and your inquiry will open directly in WhatsApp,
+            ready to send to the tailor.
+          </p>
+        </div>
+        <div class="masthead-index">CUSTOM ORDERS / 01</div>
+      </section>
+      <section class="order-section section-pad">
+        <div class="page-width order-layout">
+          <div class="order-aside">
+            <p class="eyebrow"><span></span> MADE AROUND YOU</p>
+            <h2>Let’s make it<br /><em>personal.</em></h2>
+            <p>
+              Choose a style and tell us a little about what you need. We’ll
+              take it from there together.
+            </p>
+            <div class="contact-direct">
+              <span class="contact-icon"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></span>
+              <div>
+                <small>PREFER A QUICK CHAT?</small
+                ><a
+                  href="https://wa.me/2349060296187"
+                  target="_blank"
+                  rel="noopener"
+                  >+234 906 029 6187
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </div>
+            <div class="contact-direct">
+              <span class="contact-icon"
+                ><i class="fa-regular fa-clock"></i
+              ></span>
+              <div>
+                <small>YOUR INQUIRY GOES TO</small
+                ><span>SEYI, the tailor and founder</span>
+              </div>
+            </div>
+          </div>
+          <form id="order-form" class="order-form">
+            <div class="form-heading">
+              <span>01 — YOUR DETAILS</span
+              ><span>ALL FIELDS MARKED * ARE REQUIRED</span>
+            </div>
+            <div class="form-row">
+              <label
+                >Your name *<input
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Full name"
+                  required /></label
+              ><label
+                >Phone number *<input
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="e.g. 080 1234 5678"
+                  required
+              /></label>
+            </div>
+            <div class="form-row">
+              <label
+                >Style you’re interested in *<select
+                  name="category"
+                  id="order-category"
+                  required
+                >
+                  <option value="" disabled selected>
+                    Select a collection
+                  </option>
+                  <option>Ankara Style</option>
+                  <option>Cut &amp; Sew</option>
+                  <option>Kaftans</option>
+                  <option>Office Wear</option>
+                  <option>Senator Wear</option>
+                  <option>Something custom</option>
+                </select></label
+              ><label
+                >When do you need it?<input name="date" type="date"
+              /></label>
+            </div>
+            <label
+              >Tell us about your order *<textarea
+                name="message"
+                rows="5"
+                placeholder="Occasion, preferred fit, color, fabric or anything else you have in mind..."
+                required
+              ></textarea>
+            </label>
+            <label class="consent-label"
+              ><input name="consent" type="checkbox" required /><span
+                >I agree to share these details with SEYVORALUXE so the tailor
+                can respond to my inquiry.</span
+              ></label
+            >
+            <button class="button button-dark submit-button" type="submit">
+              Send inquiry on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+            </button>
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <p class="form-footnote">
+              <i class="fa-solid fa-lock"></i> Your details are used to respond
+              to this inquiry.
+            </p>
+          </form>
+        </div>
+      </section>
+      <section class="order-reassurance">
+        <div class="page-width reassurance-grid">
+          <div>
+            <i class="fa-solid fa-message"></i><span>Direct conversation</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-ruler"></i><span>Personal fit guidance</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-shirt"></i
+            ><span>Made with care in Lagos</span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html"
+            ><span>SEYVORA<span class="brand-accent">LUXE</span></span
+            ><small>AFRICAN MENSWEAR</small></a
+          >
+          <p>Modern African menswear.<br />Thoughtfully made in Lagos.</p>
+        </div>
+        <div class="footer-column">
+          <h3>EXPLORE</h3>
+          <a href="index.html">Home</a><a href="collections.html">Collections</a
+          ><a href="about.html">Our story</a
+          ><a href="order.html">Custom orders</a>
+        </div>
+        <div class="footer-column">
+          <h3>GET IN TOUCH</h3>
+          <a href="tel:+2349060296187">+234 906 029 6187</a
+          ><a href="https://wa.me/2349060296187" target="_blank" rel="noopener"
+            >WhatsApp the tailor</a
+          ><a href="order.html">Send an inquiry</a>
+        </div>
+        <div class="footer-note">
+          <span class="footer-star">✳</span>
+          <p>Made for your<br />kind of occasion.</p>
+        </div>
+      </div>
+      <div class="page-width footer-bottom">
+        <span>© <span data-year></span> SEYVORALUXE. All rights reserved.</span
+        ><span>LAGOS, NIGERIA</span>
+      </div>
+    </footer>
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/2349060296187"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat with SEYVORALUXE on WhatsApp"
+      ><i class="fa-brands fa-whatsapp"></i><span>Let’s talk</span></a
+    >
+  </body>
+</html>
